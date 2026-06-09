@@ -1,13 +1,13 @@
 import lightkurve as lk
 
 
-def readInFile(star):
+def readInFile(star,time,author):
     # Initialize search_result list
     search_result = []
 
-    # Gather data from NASA databeses from required star
-    search_result = lk.search_lightcurve(star, author='Kepler', cadence="long")
-    lightInfo = search_result[4].download()
+    # Gather data from NASA databases from required star
+    search_result = lk.search_lightcurve(star, author=author, cadence="long")
+    lightInfo = search_result[time].download()
 
     # Used to check all the columns of data imported I didn't need
     # print(lightInfo.columns)

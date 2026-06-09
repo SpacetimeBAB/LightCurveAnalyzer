@@ -3,10 +3,10 @@ from readInFile import readInFile as starInfo
 import numpy as np
 
 
-def plotLight(star):
+def plotLight(star,time,author):
 
     # Call readInFile for lightInfo results for star
-    info = starInfo(star)
+    info = starInfo(star,time,author)
 
     # Used to check array type
     # print(type(info.time))
