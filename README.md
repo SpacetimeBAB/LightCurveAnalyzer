@@ -7,7 +7,7 @@ Inspired by Dr. Webb's research on light helping study Blazars. This project wil
 * **Automated Data Retrieval:** Fetches real observational data directly from NASA's archives.
 * **Time-Series Visualization:** Plots raw stellar flux over time using `matplotlib`.
 * **Transit Analysis:** Highlights the periodic dips in brightness caused by exoplanets passing between the host star and the telescope.
-* **Will Keep being worked on
+* **Wiki:** Currently being worked on
 
 ## Technologies Used
 * **Python 3**
